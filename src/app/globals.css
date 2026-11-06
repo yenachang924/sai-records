@@ -1,0 +1,88 @@
+:root{--paper:#f8f7f2;--cream:#f0eee7;--card:#fffefa;--ink:#252923;--muted:#6f756e;--line:#dcded6;--green:#304c41;--green-light:#e6ece7;--orange:#c87956;--shadow:0 18px 48px rgba(31,49,39,.06)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.65}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+a{color:inherit;text-decoration:none}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.site-header{height:82px;display:flex;align-items:center;justify-content:space-between;max-width:1200px;padding:0 34px;margin:auto;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-size:19px;font-weight:700;letter-spacing:-.04em}
+.brand-mark{display:inline-grid;place-items:center;color:var(--orange);font-size:29px;line-height:1}
+.site-header nav{display:flex;gap:36px;font-size:14px;color:#4c554d}
+.site-header nav a:hover,.site-footer a:hover,.back-link:hover{color:var(--orange)}
+.intro{position:relative;max-width:1200px;min-height:610px;margin:auto;padding:98px 34px 80px;overflow:hidden}
+.intro:after{content:"";position:absolute;z-index:-1;right:5%;top:50px;width:455px;height:455px;border:1px solid #d7d9cf;border-radius:50%;box-shadow:0 0 0 64px rgba(229,232,221,.38),0 0 0 130px rgba(232,231,221,.23)}
+.intro:before{content:"✳";position:absolute;right:220px;top:245px;color:#dca98d;font-size:130px;line-height:1;transform:rotate(-13deg)}
+.intro-kicker,.eyebrow{display:block;text-transform:uppercase;letter-spacing:.16em;color:var(--orange);font-size:11px;font-weight:700}
+.intro-kicker{display:flex;align-items:center;gap:10px;margin-bottom:26px}
+.tiny-star{color:var(--orange);font-size:22px;line-height:1}
+.intro h1,.write-header h1{font-family:Georgia,"Nanum Myeongjo","Batang",serif;font-size:clamp(44px,5.5vw,76px);font-weight:500;line-height:1.28;letter-spacing:-.07em;margin:0 0 26px;max-width:760px}
+.intro h1 em,.write-header h1 em{font-style:normal;color:var(--green)}
+.intro>p{max-width:450px;color:#59645c;font-size:17px;line-height:1.9;margin-bottom:34px}
+.intro-aside{position:absolute;right:35px;bottom:82px;color:#7f847b;font-family:Georgia,"Batang",serif;font-size:15px;writing-mode:vertical-rl}
+.button{border:0;border-radius:3px;display:inline-flex;justify-content:center;align-items:center;gap:32px;min-height:52px;padding:12px 22px;font-size:14px;font-weight:700;transition:background .2s,transform .2s}
+.button:hover{transform:translateY(-2px)}
+.button-primary{background:var(--green);color:#fff}
+.button-primary:hover{background:#456457}
+.button-outline{background:transparent;border:1px solid var(--green);color:var(--green)}
+.button:disabled{opacity:.6;cursor:wait;transform:none}
+.questions-section,.stories-section{padding:78px max(34px,calc((100vw - 1132px)/2));}
+.questions-section{background:#eeeee7}
+.stories-section{background:var(--paper);padding-bottom:110px}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:31px}
+.section-heading h2,.replies-section h2,.side-card h2{font-family:Georgia,"Nanum Myeongjo","Batang",serif;font-weight:500;letter-spacing:-.05em;margin:9px 0 0;font-size:34px;line-height:1.35}
+.section-heading>p,.section-heading>span{color:var(--muted);font-size:14px;margin-bottom:4px}
+.question-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.question-card{position:relative;min-height:190px;background:var(--card);padding:27px 26px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow);border:1px solid #ecebe4;transition:transform .2s,box-shadow .2s}
+.question-card:hover,.story-card:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(31,49,39,.1)}
+.question-index{color:var(--orange);font-size:11px;letter-spacing:.06em;font-weight:700}
+.question-card strong{font-family:Georgia,"Nanum Myeongjo","Batang",serif;font-weight:500;font-size:22px;line-height:1.5;letter-spacing:-.04em;max-width:260px;padding-right:20px}
+.question-arrow{position:absolute;bottom:25px;right:27px;color:var(--green)}
+.filter-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:25px}
+.filter{background:transparent;border:1px solid var(--line);border-radius:30px;padding:8px 16px;color:#5b645d;font-size:13px}
+.filter.active,.filter:hover{background:var(--green);border-color:var(--green);color:white}
+.story-list{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.story-card{background:var(--card);min-height:230px;border:1px solid #ebece6;padding:28px 30px;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.story-card-top,.story-card-bottom,.reply-meta,.reply-actions{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.story-date,.story-card-bottom{font-size:12px;color:var(--muted)}
+.story-card>p{font-family:Georgia,"Nanum Myeongjo","Batang",serif;font-size:19px;letter-spacing:-.03em;line-height:1.7;white-space:pre-wrap;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:25px 0 auto}
+.story-card-bottom{margin-top:22px;border-top:1px solid var(--line);padding-top:15px}
+.empty-state{grid-column:1/-1;min-height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px dashed #cbd0c7;color:var(--muted);text-align:center}
+.site-footer{max-width:1200px;margin:auto;padding:38px 34px 45px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:30px;font-size:13px;color:var(--muted)}
+.site-footer strong{color:var(--ink);font-size:16px;letter-spacing:-.04em;margin-left:8px}
+.site-footer p{margin:8px 0}.site-footer>div:last-child{text-align:right}
+.back-link{display:inline-block;color:#6c756d;font-size:13px;margin-bottom:38px}
+.write-page,.detail-page,.manage-page{max-width:1200px;margin:auto;padding:45px 34px 110px}
+.write-header{padding:22px 0 44px}.write-header h1{font-size:clamp(40px,5vw,64px);margin:14px 0}.write-header p{color:var(--muted);margin:0}
+.write-layout{display:grid;grid-template-columns:minmax(240px,340px) minmax(0,1fr);gap:42px;align-items:start}
+.prompt-picker{display:flex;flex-direction:column;gap:10px}
+.prompt-option{text-align:left;background:transparent;border:1px solid var(--line);padding:21px 22px;color:var(--ink)}
+.prompt-option.selected,.prompt-option:hover{border-color:var(--green);background:var(--green-light)}
+.prompt-option span{display:block;color:var(--orange);font-size:11px;font-weight:700;letter-spacing:.08em;margin-bottom:9px}
+.prompt-option strong{display:block;font-size:16px;line-height:1.5;letter-spacing:-.03em}
+.composer,.confirmation{background:var(--card);border:1px solid #e7e9e2;box-shadow:var(--shadow);padding:38px 42px}
+.composer h2,.confirmation h2,.feedback-panel h2{font-family:Georgia,"Nanum Myeongjo","Batang",serif;font-size:30px;line-height:1.4;letter-spacing:-.05em;font-weight:500;margin:10px 0 19px}
+.privacy-note{background:var(--green-light);padding:17px 19px;color:#486154;font-size:13px;line-height:1.7;margin:0 0 29px}
+.composer label,.reply-form label{display:block;font-size:13px;font-weight:700;margin:20px 0 8px}
+.composer input,.composer textarea,.reply-form input,.reply-form textarea{width:100%;border:1px solid #cdd3cb;border-radius:2px;padding:14px 16px;background:#fff;color:var(--ink);outline-color:var(--orange);resize:vertical}
+.composer textarea,.reply-form textarea{line-height:1.7}
+.composer .button{margin-top:23px;width:100%}.fine-print{font-size:12px;color:#879087;line-height:1.6}.composer .fine-print{margin-top:16px}
+.form-error{color:#ad3b31;font-size:13px;margin:14px 0}.text-button,.quiet-button{background:none;border:none;padding:4px;color:var(--green);text-decoration:underline;text-underline-offset:3px;font-size:13px}.danger{color:#a0453d}
+.confirmation>p{color:var(--muted);max-width:520px}.confirmation .button{margin:15px 14px 0 0}
+.story-hero{padding:40px 0 60px;border-bottom:1px solid var(--line);max-width:870px}
+.story-hero h1{font-family:Georgia,"Nanum Myeongjo","Batang",serif;font-weight:500;letter-spacing:-.06em;font-size:clamp(36px,4vw,56px);margin:12px 0 27px}
+.story-hero>p{font-size:19px;line-height:2;white-space:pre-wrap;letter-spacing:-.02em}
+.detail-columns{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:62px;padding-top:54px}
+.replies-section .section-heading{align-items:center}
+.reply-thread{border-top:1px solid var(--line)}.reply-card{padding:24px 0}.reply-card p{white-space:pre-wrap;line-height:1.9;font-size:15px}
+.reply-child{margin-left:35px;padding-left:22px;border-left:2px solid #c5d2c8}.reply-meta strong{font-size:13px}.reply-meta span{font-size:12px;color:var(--muted)}
+.reply-actions{justify-content:flex-start}.reply-form{margin:15px 0 30px;padding:25px;background:#edf1ea}.reply-form .button{margin-top:19px}
+.report-control{display:inline-flex;align-items:center;gap:8px;position:relative}.report-options{position:absolute;z-index:2;left:0;top:100%;min-width:170px;background:white;border:1px solid var(--line);box-shadow:var(--shadow);padding:10px;display:flex;flex-direction:column;align-items:stretch}.report-options span{font-size:11px;color:var(--muted);padding:3px 7px}.report-options button{border:0;background:transparent;padding:7px;text-align:left;font-size:12px}.report-options button:hover{background:var(--green-light)}.small-message{font-size:12px;color:var(--muted)}
+.replies-section>.button{margin-top:25px}.side-card{background:var(--cream);padding:28px;margin-bottom:16px}.side-card h2{font-size:23px}.side-card>p{font-size:13px;color:var(--muted)}
+.resource-link,.related-link{display:block;border-top:1px solid #d1d5ca;padding:15px 0}.resource-link strong,.resource-link span{display:block}.resource-link strong{font-size:14px}.resource-link span{font-size:12px;color:var(--muted);margin-top:5px}.related-link{font-size:13px;line-height:1.7}
+.feedback-panel{background:var(--green-light);padding:32px;margin-top:65px}.feedback-panel h2{font-size:24px}.score-row{display:flex;gap:8px;margin:22px 0}.score-row button{height:42px;width:42px;border:1px solid #aebdb0;background:#fff;color:var(--green);border-radius:50%}.score-row button:hover{background:var(--green);color:white}
+.manage-banner{background:var(--green-light);padding:35px 42px;margin-bottom:30px}.manage-banner h1{font-family:Georgia,"Nanum Myeongjo","Batang",serif;font-weight:500;letter-spacing:-.04em;margin:8px 0}.manage-banner p{color:#4e6155}.manage-actions{display:flex;align-items:center;gap:20px;margin-top:23px}.managed-body{max-width:760px;padding:35px 42px;background:var(--card);border:1px solid var(--line)}.managed-body p{font-size:17px;white-space:pre-wrap;line-height:2}
+.page-message{min-height:40vh;display:grid;place-items:center;color:var(--muted)}.muted{color:var(--muted);font-size:14px}
+@media(max-width:850px){.question-grid{grid-template-columns:repeat(2,1fr)}.intro:before{right:90px;opacity:.4}.intro:after{right:-110px;opacity:.5}.detail-columns{grid-template-columns:1fr}.side-column{display:grid;grid-template-columns:1fr 1fr;gap:16px}.write-layout{gap:22px;grid-template-columns:230px 1fr}}
+@media(max-width:620px){.site-header{height:68px;padding:0 20px}.site-header nav{gap:16px;font-size:12px}.brand{font-size:16px}.brand-mark{font-size:24px}.intro{min-height:540px;padding:75px 22px 60px}.intro:after{width:310px;height:310px;top:190px;right:-170px}.intro:before{font-size:85px;top:280px;right:10px}.intro h1{font-size:44px;position:relative;z-index:1}.intro>p{font-size:15px;position:relative;z-index:1;max-width:330px}.intro-aside{display:none}.questions-section,.stories-section{padding:65px 20px}.section-heading{display:block}.section-heading h2{font-size:29px}.section-heading>p{margin-top:12px}.question-grid,.story-list{grid-template-columns:1fr}.question-card{min-height:160px}.story-card{min-height:200px}.site-footer{padding:35px 20px;display:block}.site-footer>div:last-child{text-align:left;margin-top:28px}.write-page,.detail-page,.manage-page{padding:30px 20px 75px}.write-layout{display:block}.prompt-picker{flex-direction:row;overflow-x:auto;margin:0 -20px 20px;padding:0 20px 8px}.prompt-option{min-width:210px}.composer,.confirmation{padding:27px 24px}.story-hero{padding:20px 0 40px}.story-hero h1{font-size:36px}.story-hero>p{font-size:17px}.detail-columns{padding-top:35px;gap:45px}.side-column{display:block}.reply-child{margin-left:16px}.feedback-panel{padding:25px}.manage-banner{padding:26px 24px}.managed-body{padding:26px 24px}}
